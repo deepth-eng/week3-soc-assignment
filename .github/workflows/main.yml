@@ -49,3 +49,6 @@ jobs:
           echo "ETIP CI/CD foundation created successfully."
           echo "Application source code is not available yet."
           echo "Testing, Docker build, and deployment stages will be added in future development."
+         name : hello its me 
+         run: t
+         
